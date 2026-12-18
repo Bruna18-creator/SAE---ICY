@@ -1,0 +1,36 @@
+CREATE TABLE candidatures(
+id INT AUTO_INCREMENT PRIMARY KEY,
+nom VARCHAR(50) NOT NULL,
+prenom VARCHAR(50)NOT NULL,
+dateDeNaissance DATE NOT NULL,
+lieuDeNaissance VARCHAR(100) NOT NULL,
+niveauEtude VARCHAR(50) NOT NULL,
+adressePostale VARCHAR(100),
+adresseMail VARCHAR(100) NOT NULL,
+tel VARCHAR(30) NOT NULL,
+anneeDiplome YEAR ,
+etablissement VARCHAR(100) NOT NULL,
+formation VARCHAR(100) NOT NULL,
+cv_chemin VARCHAR(100) NOT NULL,
+numeroSociale VARCHAR(20) NOT NULL
+);
+
+
+
+CREATE TABLE UTILISATEURS (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    identifiant VARCHAR(100) NOT NULL UNIQUE,
+    mot_de_passe VARCHAR(255) NOT NULL, #le hash
+    role ENUM('RH', 'ADMIN') NOT NULL,
+    date_creation TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+    CREATE TABLE journal (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    utilisateur_id INT NULL,
+    role ENUM('RH', 'ADMIN') NOT NULL,
+    action VARCHAR(100) NOT NULL,
+    details TEXT NULL,
+    ip VARCHAR(45) NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

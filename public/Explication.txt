@@ -1,0 +1,1 @@
+Ce dossier regroupe toutes autres pages du site , la seule page disponible et accessible au public est la page d'accueil. Donc tout le monde vient à l'accueil puis ensuite ils sont redirigés

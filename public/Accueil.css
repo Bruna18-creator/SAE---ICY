@@ -1,0 +1,98 @@
+body{
+    background-color:#FFFFFF ;
+    font-family:'Times New Roman', Times, sans-serif;
+}
+.Nav{
+    display:flex;
+    padding-left: 0%;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none; /*pour retirer les puces*/
+    color :#174C55;
+   
+}
+.Nav1{
+    font-weight: bolder;
+}
+.Nav2 {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;  
+}
+a{
+     text-decoration: none;
+     color :#174C55;
+}
+.Section1{
+    background-color:#EAF4F2;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+.Bloc1{
+    background-color:#abeabf;
+    border-radius: 20px;
+    width: 116px;
+    height: 22px;
+    margin: 7px;
+    color:#0c6930;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Bloc3{
+     color :#174C55;
+     font-size: 30px;
+     font-weight: bolder; 
+
+}
+.Bloc4{
+    color:rgb(83, 92, 89);
+}
+.Bloc2{
+    background-color:#74979e ;
+    width:220px;
+    height: 30px;
+    border-radius: 10px;
+    color: #EAF4F2;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:auto;
+
+}
+.Rejoindre{
+    font-size: 25px;
+    color:#174C55;
+}
+.Cartes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.Carte {
+    background-color: #EAF4F2;
+    border-radius: 15px;
+    padding: 20px;
+    flex: 1;
+}
+.Footer  {
+    display:flex;
+    justify-content: center;
+    column-gap: 20px;
+    padding-left: 0%;
+    font-size: larger;
+    align-items: center;
+    list-style: none; /*pour retirer les puces*/
+    color :#174C55;
+}
+.droit{
+    margin-right: 10px;
+}
